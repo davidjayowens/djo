@@ -92,7 +92,7 @@ NUM_FORMATS['date-iso'] = 'yyyy-mm-dd'
 
 
 ### Functions
-def color(value:str, validate:bool=False) -> str:
+def color(value:str, validate:bool=False) -> str|None:
     """
     Given a keyword or RGB hex value, return a validated color hex string.
 
@@ -122,4 +122,4 @@ def color(value:str, validate:bool=False) -> str:
                          "or a valid color keyword.")
 
     else:
-        return()
+        return
